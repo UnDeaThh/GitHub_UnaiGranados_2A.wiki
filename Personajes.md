@@ -8,8 +8,9 @@
       - Objeto : Pedido de suministros
       - Pasiva : Entrenamiento militar 
 - ### *La Cazadora* ###
-  - 
+  - Valiente cazadora que fue congelada durante una misión. Busca a su enemigo en la Armazmorra.
    - #### *Equipo inicial*: ####
-      - Arma : 
-      - Objeto : 
-      - Pasiva : 
+      - Arma 1 : Revolver oxidado
+      - Arma 2 : Ballesta
+      - Objeto : Ninguno
+      - Pasiva : Perro
