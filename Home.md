@@ -1,7 +1,7 @@
 # ENTER THE GUNGEON #
 ![](https://github.com/UnDeaThh/GitHub_UnaiGranados_2A/blob/master/WikiResources/Enter%20The%20Gungeon.jpg)
 - El Juego
-- Personajes
+- [Personajes](https://github.com/UnDeaThh/GitHub_UnaiGranados_2A/wiki/Personajes)
    - El Marine
    - La Cazadora
    - El Piloto
